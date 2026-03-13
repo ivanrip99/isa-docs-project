@@ -1,0 +1,13 @@
+date,product,quantity,unit_price,total,region,salesperson
+2025-01-05,Widget A,10,29.99,299.90,North,Alice Johnson
+2025-01-08,Gadget X,5,199.99,999.95,South,Bob Smith
+2025-01-12,Widget B,25,14.99,374.75,North,Alice Johnson
+2025-01-15,Widget A,8,29.99,239.92,East,Carol Davis
+2025-01-18,Gadget Y,3,499.99,1499.97,West,Dan Wilson
+2025-01-22,Widget B,30,14.99,449.70,South,Bob Smith
+2025-01-25,Gadget X,2,199.99,399.98,North,Alice Johnson
+2025-02-01,Widget A,15,29.99,449.85,East,Carol Davis
+2025-02-05,Gadget Y,1,499.99,499.99,North,Dan Wilson
+2025-02-10,Widget B,20,14.99,299.80,West,Bob Smith
+2025-02-14,Widget A,12,29.99,359.88,South,Alice Johnson
+2025-02-18,Gadget X,7,199.99,1399.93,East,Carol Davis
